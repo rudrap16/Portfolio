@@ -1,6 +1,6 @@
 # Hi 👋, I am Rudra 
 
-<h3 align="center">A passionate Software Engineering sophomore studying at Seneca Polytechnic. Looking for Summer 2026 internship to learn more about the real-world applications and scenarios.</h3>
+<h3 align="center">A passionate Software Engineering sophomore studying at Seneca Polytechnic. Looking for 2026 Summer-internship to learn more about the real-world applications and scenarios.</h3>
 
 - 📫 How to reach me: **rspatel42@myseneca.ca**
 <h3 align="left">Connect with me:</h3>
@@ -37,17 +37,26 @@
 
 ## 🧑‍💻 Experience
 
+### Service Hub Ambassador– Seneca Polytechnic                                    
+*Dec. 2025–Present* 
+- Delivered front-line customer service by assisting students, faculty, and staff with inquiries in person, by phone, and via email.
+- Provided accurate information on academic services, registration, and campus resources, ensuring a positive student experience.
+- Resolved issues efficiently and escalated complex cases to appropriate departments when needed.
+- Maintained accurate records using internal systems while following institutional policies and service standards.
+
+### Software Engineering Intern- Seneca HELIX
+*May 2025- Aug 2025* 
+- Designed and developed production-ready software features in Python and JavaScript for innovation projects supporting startups and internal teams.
+- Collaborated closely with product stakeholders and engineers to translate requirements into scalable technical solutions.
+- Debugged, optimized, and tested applications to improve performance and reliability.
+- Built proof-of-concept prototypes to evaluate new technologies and documented technical findings.
+- Used Git and Agile workflows to ship features iteratively and receive continuous feedback. 
+
 ### Customer Service Representative – Walmart
 *Sep 24 - Present*  
 - Resolved customer inquiries and complaints, improving customer satisfaction.  
 - Processed returns, exchanges, and transactions while ensuring smooth operations.  
 - Promoted additional products, contributing to increased sales and meeting performance goals.
-
-### Data Analyst – Shreeji Developers Pvt. Ltd.
-*Mar 23 - Aug 23*  
-- Interpreted data and generated actionable insights.  
-- Collaborated with other departments to understand data requirements.  
-- Ensured data accuracy by identifying and correcting errors or inconsistencies.
 
 ### Junior Software Developer (Volunteer) – Seneca Software Developers Club
 *Sep 23 - Present*  
@@ -59,25 +68,33 @@
 
 ## 📂 Projects
 
+### Smart Safe Reminder Timer – (FRDM-K66F Embedded system) 
+- Built a secure full-stack web application using Django with role-based authentication and access control.
+- Implemented encryption and hashing to protect sensitive user data and ensure data integrity.
+- Designed RESTful APIs and a responsive UI to support scalable file operations.
+- Applied secure coding practices aligned with real-world financial data protection standards. 
+
+### NASDAQ-100 Data Analysis & Price Prediction 
+- Analyzed 700K+ financial records to identify market trends and price patterns.
+- Built feature pipelines and applied machine learning models to predict stock price movements.
+- Wrote optimized SQL queries to support analytics workflows and reporting.
+- Gained experience working with large-scale financial datasets and performance-sensitive systems.
+
 ### 🤖 Face Recognition from Images using Azure LLM
-![Face Recognition](assets/images/face_recognition.png)  
 - Developed a face recognition application utilizing Azure’s large language model for image analysis and feature extraction.  
 - Integrated Azure Cognitive Services for efficient facial recognition and verification.  
 - Optimized system performance for improved accuracy and response times.
 
 ### 🔐 Secure File Sharing Web Application
-![Secure File Sharing](assets/images/secure_file_sharing.png)  
 - Developed a secure file-sharing web app using Django, featuring user authentication and file access management.  
 - Implemented Fernet encryption and hashing to ensure secure file uploads, downloads, and data integrity.  
 - Created a responsive interface with HTML, CSS, and Bootstrap for a seamless user experience.
 
 ### 📱 Inventory Management System
-![Inventory Management](assets/images/inventory_management.png)  
 - Designed and implemented a system to manage inventory for smartphones and laptops, utilizing a generic Inventory class and a base class named Product.  
 - Developed derived classes for specific product types and functionalities for adding/removing products, displaying by category, and calculating total inventory value.
 
 ### 📋 Custom Weighted List Class Template
-![Weighted List](assets/images/custom_weighted_list.png)  
 - Built a dynamic Weighted List class template from scratch with unique element reordering upon searches.  
 - Implemented core functionalities, including adding, searching, and removing elements, using object-oriented programming, templates, and dynamic memory management without relying on the Standard Template Library (STL).
 
