@@ -1,6 +1,6 @@
 # Hi 👋, I am Rudra 
 
-<h3 align="center">A passionate Software Engineering sophomore studying at Seneca Polytechnic. Looking for Summer 2025 internship to learn more about the real-world applications and scenarios.</h3>
+<h3 align="center">A passionate Software Engineering sophomore studying at Seneca Polytechnic. Looking for Summer 2026 internship to learn more about the real-world applications and scenarios.</h3>
 
 - 📫 How to reach me: **rspatel42@myseneca.ca**
 <h3 align="left">Connect with me:</h3>
